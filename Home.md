@@ -40,8 +40,16 @@ CustomerService.java<br>
 <br>
 <br>
 사용자는  registerform.jsp에 접근하여 회원가입을 할 수 있다.
-회원가입을 하는 경우 , CustomerService클래스의 HashMap 자료구조를 통하여, 사용자의 정보가 등록된다.
+register를 요청하는 경우,
+Tomcat은 DoRegister.java에 service를 호출하여,
+입력받은 사용자의 정보로 Customer 객체를 생성하여
+CustomerService클래스(가상의 DB)의 HashMap 자료구조내에 사용자를 추가한다.
+<br><br>
+후에 사용자의 Login 요청에
+Tomcat은 DoLogin.java에 service를 호출하여,
+입력받은 사용자의 정보를 가지고,
+CustomerService(가상의 DB)클래스에 접근하여, 사용자의 회원 여부를 확인한다.
 
-후에 Login request가 있는 경우,  
+
 
  
