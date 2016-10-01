@@ -18,17 +18,17 @@ Controller - business Logic 수행<br>
 
 ---
 
-Model<br>
+Model(Bean)<br>
 Customer.java<br>
 <br>
-View<br>
+View(JSP)<br>
 loginform.jsp<br>
 loginfailed.jsp<br>
 registerform.jsp<br>
 registerSuccess.jsp<br>
 registerFailed.jsp<br>
 <br>
-Controller<br>
+Controller(Servlet)<br>
 Home.java<br>
 DoLogin.java<br>
 DoRegister.java<br>
