@@ -23,10 +23,11 @@ Customer.java<br>
 <br>
 View(JSP)<br>
 loginform.jsp<br>
+loginSuccess.jsp<br>
 loginfailed.jsp<br>
 registerform.jsp<br>
 registerSuccess.jsp<br>
-registerFailed.jsp<br>
+
 <br>
 Controller(Servlet)<br>
 Home.java<br>
