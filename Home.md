@@ -3,7 +3,7 @@
 -MVC Model
 MVC(Model View Controller)의 약자로 에플리케이션을 세가지의 역할로 구분한 개발 방법론이다. 
 
-Model = 데이터의 구조를 표현<br>
+Model - 데이터의 구조를 표현<br>
 View - 사용자에게 보여질 부분<br>
 Controller - business Logic 수행<br>
 
@@ -15,3 +15,23 @@ Controller - business Logic 수행<br>
 ->결과값 Bean을 저장<br><br>
 ->View(jsp) 결과값 Bean을 가져옴<br><br>
 ->결과값을 사용자에게 보여줌<br><br>
+
+---
+
+Model
+Customer.java
+
+View
+loginform.jsp
+loginfailed.jsp
+registerform.jsp
+registerSuccess.jsp
+registerFailed.jsp
+
+Controller
+Home.java
+DoLogin.java
+DoRegister.java
+
+DB
+CustomerService.java
