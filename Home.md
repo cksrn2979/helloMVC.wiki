@@ -36,3 +36,12 @@ DoRegister.java<br>
 <br>
 DB<br>
 CustomerService.java<br>
+
+<br>
+<br>
+사용자는  registerform.jsp에 접근하여 회원가입을 할 수 있다.
+회원가입을 하는 경우 , CustomerService클래스의 HashMap 자료구조를 통하여, 사용자의 정보가 등록된다.
+
+후에 Login request가 있는 경우,  
+
+ 
