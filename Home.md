@@ -7,7 +7,7 @@ Model = 데이터의 구조를 표현<br>
 View - 사용자에게 보여질 부분<br>
 Controller - business Logic 수행<br>
 
-![](https://github.com/cksrn2979/helloMVC/commit/f999a1fd4ec685a16960b3e8cb5165d9c9bba1fb)
+![](https://github.com/cksrn2979/helloMVC/blob/master/MVC.jpg?raw=true)
 
 사용자는 View(JSP)를 통해, request를 요청<br><br>
 ->컨테이너(Tomcat)는 Controller(Servlet) service() 메소드를 호출<br><br>
