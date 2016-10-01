@@ -43,7 +43,7 @@ register를 요청하는 경우,<br>
 Tomcat은 DoRegister.java에 service를 호출하여,<br>
 입력받은 사용자의 정보로 Customer 객체를 생성하여<br>
 CustomerService클래스(가상의 DB)의 HashMap 자료구조내에 사용자를 추가한다.<br>
-사용자에게 registerSuccess.jsp 요청 결과값을 보여준다
+사용자에게 registerSuccess.jsp 요청 결과값을 보여준다<br>
 <br>
 후에 사용자의 Login 요청할 경우<br>
 Tomcat은 DoLogin.java에 service를 호출하여,<br>
