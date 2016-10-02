@@ -1,18 +1,17 @@
-<h2>lombok</h2>
+<h1>lombok</h1>
 클래스 멤버필드에 대한<br>
 Getter/Setter 메소드, quals, hashCode, ToString과 멤버필드에 주입하는 생성자를<br>
 어노테이션을 통하여 자동으로 생성해준다.<br>
 <br>
-code ex)<br>
-<center><b>Customer.java</b><br></center>
+<b>Customer.java</b><br>
 <br>
 import lombok.AllArgsConstructor;<br>
 import lombok.Getter;<br>
 import lombok.Setter;<br>
 <br>
-@Getter<br>
-@Setter	<br>
-@AllArgsConstructor<br>
+<b>@Getter<br></b>
+<b>@Setter<br></b>
+<b>@AllArgsConstructor<br></b>
 public class Customer {	<br>	
 	private String id;<br>
 	private String password;<br>
